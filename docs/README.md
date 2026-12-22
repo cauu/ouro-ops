@@ -2,18 +2,27 @@
 
 The project now uses the immutable-spec workflow for active delivery.
 
+## Current scope
+
+See the [operator guide](../README.md) for Agent skills and KES rotation.
+The [macOS control plane PRD](prd/v1.0.md) and its success criteria describe
+the retired desktop design. S0014 records the transition to CLI and skills.
+
 ## Current Active Spec
 
-- [20260708T0710-S0015-containerized-e2e.md](./specs/20260708T0710-S0015-containerized-e2e.md) — 容器化端到端验收：CLI 确定性 E2E + skill/agent 行为验收（项目「验收通过」的最终标准）。
+- [S0028 — CLI and site release workflows](specs/20260724T1115-S0028-cli-site-release-workflows.md)
 
 如需开始新需求，请先在 `docs/specs/draft/` 创建新的 draft spec，并在启动执行时提升为 `docs/specs/` 根目录中的唯一 active spec。
 
 ## Draft Specs
 
-- 暂无。
+- [S0029 — Compose fleet real-host E2E](specs/draft/S0029-compose-fleet-deploy-real-host-e2e.md)
 
-## Completed Specs
+## Selected Completed Specs
 
+See the [full archive](specs/completed/) for all completed specs.
+
+- [S0015 — Containerized end-to-end acceptance](specs/completed/20260708T0710-S0015-containerized-e2e.md)
 - [20260708T0000-S0014-agent-tooling.md](./specs/completed/20260708T0000-S0014-agent-tooling.md) — Agent 侧工具面拆分：`ouro` CLI + skills 架构，退役旧 Tauri/React/sidecar/Ansible 栈。
 - [20260329T2100-S0013-github-release-and-auto-update.md](./specs/completed/20260329T2100-S0013-github-release-and-auto-update.md)
 - [20260329T1900-S0012-pool-staking-overview.md](./specs/completed/20260329T1900-S0012-pool-staking-overview.md)
@@ -29,7 +38,7 @@ The project now uses the immutable-spec workflow for active delivery.
 - [20260306T0010-S0002-phase1-phase3.md](./specs/completed/20260306T0010-S0002-phase1-phase3.md)
 - [20260306T0000-S0001-project-baseline.md](./specs/completed/20260306T0000-S0001-project-baseline.md)
 
-These completed specs archive the delivered Phase 1 to Phase 5 scope (project baseline through the Mac app delivery, relay telemetry, KES rotation, and release/auto-update) that has been explicitly closed. S0014 (active) supersedes the desktop-app direction with the CLI + skills architecture.
+These completed specs archive the delivered Phase 1 to Phase 5 scope (project baseline through the Mac app delivery, relay telemetry, KES rotation, and release/auto-update) that has been explicitly closed. S0014 supersedes the desktop-app direction with the CLI + skills architecture.
 
 ## Document Layout
 
